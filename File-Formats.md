@@ -1,0 +1,1 @@
+This is a list of File Formats that will be processed by MARIA.exe
